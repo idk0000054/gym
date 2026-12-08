@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 440" fill="none">
+  <rect width="360" height="440" fill="#EEF2EC"/>
+  <rect x="20" y="20" width="320" height="400" rx="12" stroke="#D7DFD5" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <circle cx="180" cy="148" r="38" fill="#D5DFD4"/>
+  <path d="M114 294C114 246 143 216 180 216C217 216 246 246 246 294V316H114V294Z" fill="#D5DFD4"/>
+  <rect x="96" y="344" width="168" height="28" rx="14" fill="#FFFFFF" stroke="#DCE2DA"/>
+  <text x="180" y="362" text-anchor="middle" fill="#66716A" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600">BEFORE · SAMPLE</text>
+</svg>
